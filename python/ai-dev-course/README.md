@@ -23,6 +23,9 @@ source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+**Linux note:** If `venv` fails, install it first: `sudo apt install python3-venv`  
+**Alternative:** `pip install -r requirements.txt` in your user environment also works for Day 1.
+
 ## Daily rhythm (~3 hours)
 
 1. **Hour 1** — Read the lesson, run demo scripts, ask questions
@@ -33,6 +36,6 @@ pip install -r requirements.txt
 
 | Day | Topic | Status |
 |-----|-------|--------|
-| 1 | LLM basics + tokens | In progress |
-| 2 | Prompts + parameters | — |
+| 1 | LLM basics + tokens | Done |
+| 2 | Prompts + parameters | In progress |
 | 3 | First API call | — |

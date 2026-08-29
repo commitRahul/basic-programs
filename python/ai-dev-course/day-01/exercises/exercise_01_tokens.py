@@ -16,13 +16,13 @@ ENCODING = tiktoken.get_encoding("cl100k_base")
 def count_tokens(text: str) -> int:
     """Return the number of tokens in text."""
     # TODO 1: use ENCODING.encode(text) and return the length
-    raise NotImplementedError("TODO 1: implement count_tokens")
+    return len(ENCODING.encode(text))
 
 
 def fits_in_context(text: str, max_tokens: int) -> bool:
     """Return True if text uses at most max_tokens."""
     # TODO 2: use count_tokens
-    raise NotImplementedError("TODO 2: implement fits_in_context")
+    return count_tokens(text) <= max_tokens
 
 
 def truncate_to_tokens(text: str, max_tokens: int) -> str:
@@ -31,7 +31,8 @@ def truncate_to_tokens(text: str, max_tokens: int) -> str:
     Hint: encode → slice [:max_tokens] → decode
     """
     # TODO 3: truncate without breaking mid-token (encode/decode handles this)
-    raise NotImplementedError("TODO 3: implement truncate_to_tokens")
+    return ENCODING.decode(ENCODING.encode(text)[:max_tokens])
+    # raise NotImplementedError("TODO 3: implement truncate_to_tokens")
 
 
 # --- Tests (do not edit below) ---
