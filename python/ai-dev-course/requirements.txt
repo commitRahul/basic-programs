@@ -1,0 +1,6 @@
+# Day 1
+tiktoken>=0.7.0
+
+# Day 3+ (installed later, listed here for reference)
+# openai>=1.40.0
+# python-dotenv>=1.0.0
